@@ -22,17 +22,6 @@
             box-sizing: border-box;
         }
 
-        /* Navigation */
-        nav {
-            background: rgba(var(--nav-bg-rgb), 0.95);
-            backdrop-filter: blur(10px);
-            border-bottom: 1px solid var(--border-color);
-            position: sticky;
-            top: 0;
-            z-index: 1000;
-            transition: all 0.3s ease;
-        }
-
         :root {
             --primary-color: #6366f1;
             --primary-dark: #4f46e5;
@@ -667,6 +656,15 @@
             --nav-bg-rgb: 3, 7, 18;
             --primary-color-rgb: 99, 102, 241;
             --secondary-color-rgb: 236, 72, 153;
+        }
+
+        /* Hover background - 15% lighter than dark background */
+        .language-card:hover,
+        .ai-table tr:hover,
+        .languages-table tr:hover,
+        .ai-collaboration:hover,
+        .languages-overview:hover {
+            background: var(--background-lighter) !important;
         }
 
         /* Loading animation */
