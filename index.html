@@ -286,6 +286,11 @@
             animation: fadeIn 0.8s ease;
         }
 
+        .ai-collaboration h3 {
+            color: var(--text-primary);
+            margin-bottom: 1rem;
+        }
+
         .ai-table {
             width: 100%;
             border-collapse: collapse;
@@ -297,6 +302,21 @@
             padding: 1rem;
             text-align: left;
             border-bottom: 1px solid var(--border-color);
+            color: var(--text-primary);
+        }
+
+        .languages-table {
+            width: 100%;
+            border-collapse: collapse;
+            min-width: 800px;
+        }
+
+        .languages-table th,
+        .languages-table td {
+            padding: 1rem;
+            text-align: left;
+            border-bottom: 1px solid var(--border-color);
+            color: var(--text-primary);
         }
 
         .languages-table th {
@@ -315,6 +335,11 @@
             position: sticky;
             top: 70px;
             z-index: 10;
+        }
+
+        .ai-table tr:hover,
+        .languages-table tr:hover {
+            background: var(--background-lighter);
         }
 
         .lang-cell {
