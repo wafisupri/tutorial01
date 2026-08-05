@@ -8,6 +8,13 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <script>
+        // Apply theme immediately to prevent flash
+        (function() {
+            var theme = localStorage.getItem('theme') || 'dark';
+            document.documentElement.setAttribute('data-theme', theme);
+        })();
+    </script>
     <style>
         * {
             margin: 0;
@@ -645,6 +652,21 @@
         /* Smooth scrolling */
         html {
             scroll-behavior: smooth;
+        }
+
+        /* Prevent flash of light theme on load */
+        html:not([data-theme]) {
+            --background: #030712;
+            --background-light: #0f172a;
+            --background-lighter: #1e293b;
+            --text-primary: #ffffff;
+            --text-secondary: #e2e8f0;
+            --text-muted: #94a3b8;
+            --border-color: #1e293b;
+            --card-bg: #0f172a;
+            --nav-bg-rgb: 3, 7, 18;
+            --primary-color-rgb: 99, 102, 241;
+            --secondary-color-rgb: 236, 72, 153;
         }
 
         /* Loading animation */
@@ -1678,7 +1700,7 @@ SELECT 'I am Vibe-Coding this text on Kimi Code CLI with SQL';
 
         function initTheme() {
             const savedTheme = localStorage.getItem('theme');
-            const theme = savedTheme === 'light' ? 'light' : 'dark';
+            const theme = savedTheme || 'dark';
             document.documentElement.setAttribute('data-theme', theme);
             setThemeIcon(theme);
         }
