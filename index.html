@@ -9,9 +9,14 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
     <script>
-        // Apply theme immediately to prevent flash
+        // Apply theme immediately to prevent flash - default to DARK
         (function() {
-            var theme = localStorage.getItem('theme') || 'dark';
+            var theme = localStorage.getItem('theme');
+            // Force dark if not explicitly set to light
+            if (theme !== 'light') {
+                theme = 'dark';
+                localStorage.setItem('theme', 'dark');
+            }
             document.documentElement.setAttribute('data-theme', theme);
         })();
     </script>
@@ -66,12 +71,17 @@
 
         body {
             font-family: 'Inter', sans-serif;
-            background: linear-gradient(135deg, var(--background) 0%, var(--background-light) 100%);
-            color: var(--text-primary);
+            background: linear-gradient(135deg, var(--background) 0%, var(--background-light) 100%) !important;
+            color: var(--text-primary) !important;
             line-height: 1.6;
             min-height: 100vh;
             transition: background 0.3s ease, color 0.3s ease;
             position: relative;
+        }
+
+        [data-theme="light"] body {
+            background: linear-gradient(135deg, var(--background) 0%, var(--background-light) 100%) !important;
+            color: var(--text-primary) !important;
         }
 
         body::before {
@@ -216,7 +226,7 @@
 
         .hero p {
             font-size: 1.2rem;
-            color: var(--text-secondary);
+            color: var(--text-primary) !important;
             max-width: 600px;
             margin: 0 auto 2rem;
             animation: fadeInUp 1s ease;
@@ -276,7 +286,7 @@
 
         .section-header p {
             font-size: 1.1rem;
-            color: var(--text-secondary);
+            color: var(--text-primary) !important;
             max-width: 700px;
             margin: 0 auto;
         }
