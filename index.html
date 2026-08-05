@@ -94,6 +94,15 @@
             background: rgba(255, 255, 255, 0.95);
         }
 
+        nav.scrolled {
+            background: rgba(15, 23, 42, 0.98);
+            box-shadow: var(--shadow);
+        }
+
+        [data-theme="light"] nav.scrolled {
+            background: rgba(255, 255, 255, 0.98);
+        }
+
         nav .container {
             display: flex;
             justify-content: space-between;
@@ -877,7 +886,7 @@
                     <tr>
                         <td><div class="lang-cell"><img src="https://img.shields.io/badge/Haskell-5D4F85?style=flat-square&logo=haskell&logoColor=white" alt="Haskell" class="lang-logo"> Haskell</div></td>
                         <td><code>main.hs</code></td>
-                        <td><code>ghc main.hs && ./main</code></td>
+                        <td><code>runhaskell main.hs</code></td>
                         <td>Kimi Code CLI</td>
                     </tr>
                     <tr>
@@ -895,7 +904,7 @@
                     <tr>
                         <td><div class="lang-cell"><img src="https://img.shields.io/badge/Erlang-A90533?style=flat-square&logo=erlang&logoColor=white" alt="Erlang" class="lang-logo"> Erlang</div></td>
                         <td><code>main.erl</code></td>
-                        <td><code>erlc main.erl && erl -noshell -s main main -s init stop</code></td>
+                        <td><code>erlc -o /tmp main.erl && erl -noshell -pa /tmp -s main main -s init stop</code></td>
                         <td>Kimi Code CLI</td>
                     </tr>
                     <tr>
@@ -923,6 +932,141 @@
         <div class="section-header">
             <h2 id="all-languages">All Languages (Deep Dive)</h2>
             <p>Detailed code examples and execution instructions for each programming language.</p>
+        </div>
+
+        <div class="languages-overview" style="margin-bottom: 3rem;">
+            <table class="languages-table">
+                <thead>
+                    <tr>
+                        <th>Language</th>
+                        <th>File</th>
+                        <th>Run it with</th>
+                        <th>Done through</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><div class="lang-cell"><img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go" class="lang-logo"> Go</div></td>
+                        <td><code>main.go</code></td>
+                        <td><code>go run main.go</code></td>
+                        <td>OpenCode</td>
+                    </tr>
+                    <tr>
+                        <td><div class="lang-cell"><img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" class="lang-logo"> Rust</div></td>
+                        <td><code>hello-rust/src/main.rs</code></td>
+                        <td><code>cd hello-rust && cargo run</code></td>
+                        <td>Cursor</td>
+                    </tr>
+                    <tr>
+                        <td><div class="lang-cell"><div style="background: #CC342D; color: white; padding: 2px 6px; border-radius: 3px; font-size: 12px;">RB</div> Ruby</div></td>
+                        <td><code>main.rb</code></td>
+                        <td><code>ruby main.rb</code></td>
+                        <td>Kimi Code CLI</td>
+                    </tr>
+                    <tr>
+                        <td><div class="lang-cell"><img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" class="lang-logo"> PHP</div></td>
+                        <td><code>main.php</code></td>
+                        <td><code>php main.php</code></td>
+                        <td>Kimi Code CLI</td>
+                    </tr>
+                    <tr>
+                        <td><div class="lang-cell"><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" class="lang-logo"> Python</div></td>
+                        <td><code>main.py</code></td>
+                        <td><code>python3 main.py</code></td>
+                        <td>Kimi Code CLI</td>
+                    </tr>
+                    <tr>
+                        <td><div class="lang-cell"><img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" class="lang-logo"> TypeScript</div></td>
+                        <td><code>main.ts</code></td>
+                        <td><code>node main.ts</code></td>
+                        <td>Kimi Code CLI</td>
+                    </tr>
+                    <tr>
+                        <td><div class="lang-cell"><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" class="lang-logo"> JavaScript</div></td>
+                        <td><code>main.js</code></td>
+                        <td><code>node main.js</code></td>
+                        <td>Kimi Code CLI</td>
+                    </tr>
+                    <tr>
+                        <td><div class="lang-cell"><img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Bash" class="lang-logo"> Bash</div></td>
+                        <td><code>main.sh</code></td>
+                        <td><code>bash main.sh</code></td>
+                        <td>Kimi Code CLI</td>
+                    </tr>
+                    <tr>
+                        <td><div class="lang-cell"><img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" alt="C" class="lang-logo"> C</div></td>
+                        <td><code>main.c</code></td>
+                        <td><code>clang main.c -o main && ./main</code></td>
+                        <td>Kimi Code CLI</td>
+                    </tr>
+                    <tr>
+                        <td><div class="lang-cell"><img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" class="lang-logo"> C++</div></td>
+                        <td><code>main.cpp</code></td>
+                        <td><code>clang++ main.cpp -o main && ./main</code></td>
+                        <td>Kimi Code CLI</td>
+                    </tr>
+                    <tr>
+                        <td><div class="lang-cell"><img src="https://img.shields.io/badge/Java-E76F00?style=flat-square&logo=java&logoColor=white" alt="Java" class="lang-logo"> Java</div></td>
+                        <td><code>Main.java</code></td>
+                        <td><code>javac Main.java && java Main</code></td>
+                        <td>Kimi Code CLI</td>
+                    </tr>
+                    <tr>
+                        <td><div class="lang-cell"><img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="C#" class="lang-logo"> C#</div></td>
+                        <td><code>main.cs</code></td>
+                        <td><code>dotnet run main.cs</code></td>
+                        <td>Kimi Code CLI</td>
+                    </tr>
+                    <tr>
+                        <td><div class="lang-cell"><img src="https://img.shields.io/badge/Zig-F7A41D?style=flat-square&logo=zig&logoColor=black" alt="Zig" class="lang-logo"> Zig</div></td>
+                        <td><code>main.zig</code></td>
+                        <td><code>zig run main.zig</code></td>
+                        <td>Kimi Code CLI</td>
+                    </tr>
+                    <tr>
+                        <td><div class="lang-cell"><img src="https://img.shields.io/badge/Haskell-5D4F85?style=flat-square&logo=haskell&logoColor=white" alt="Haskell" class="lang-logo"> Haskell</div></td>
+                        <td><code>main.hs</code></td>
+                        <td><code>runhaskell main.hs</code></td>
+                        <td>Kimi Code CLI</td>
+                    </tr>
+                    <tr>
+                        <td><div class="lang-cell"><img src="https://img.shields.io/badge/OCaml-EC6813?style=flat-square&logo=ocaml&logoColor=white" alt="OCaml" class="lang-logo"> OCaml</div></td>
+                        <td><code>main.ml</code></td>
+                        <td><code>ocaml main.ml</code></td>
+                        <td>Kimi Code CLI</td>
+                    </tr>
+                    <tr>
+                        <td><div class="lang-cell"><img src="https://img.shields.io/badge/Elixir-4B275F?style=flat-square&logo=elixir&logoColor=white" alt="Elixir" class="lang-logo"> Elixir</div></td>
+                        <td><code>main.exs</code></td>
+                        <td><code>elixir main.exs</code></td>
+                        <td>Kimi Code CLI</td>
+                    </tr>
+                    <tr>
+                        <td><div class="lang-cell"><img src="https://img.shields.io/badge/Erlang-A90533?style=flat-square&logo=erlang&logoColor=white" alt="Erlang" class="lang-logo"> Erlang</div></td>
+                        <td><code>main.erl</code></td>
+                        <td><code>erlc -o /tmp main.erl && erl -noshell -pa /tmp -s main main -s init stop</code></td>
+                        <td>Kimi Code CLI</td>
+                    </tr>
+                    <tr>
+                        <td><div class="lang-cell"><img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white" alt="Swift" class="lang-logo"> Swift</div></td>
+                        <td><code>main.swift</code></td>
+                        <td><code>swift main.swift</code></td>
+                        <td>Kimi Code CLI</td>
+                    </tr>
+                    <tr>
+                        <td><div class="lang-cell"><img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" class="lang-logo"> Kotlin</div></td>
+                        <td><code>main.kt</code></td>
+                        <td><code>kotlinc main.kt -include-runtime -d main.jar && java -jar main.jar</code></td>
+                        <td>Kimi Code CLI</td>
+                    </tr>
+                    <tr>
+                        <td><div class="lang-cell"><img src="https://img.shields.io/badge/SQL%20(SQLite)-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQL" class="lang-logo"> SQL</div></td>
+                        <td><code>main.sql</code></td>
+                        <td><code>sqlite3 :memory: < main.sql</code></td>
+                        <td>Kimi Code CLI</td>
+                    </tr>
+                </tbody>
+            </table>
         </div>
 
         <div class="languages-container">
@@ -1074,7 +1218,7 @@ echo "I am Vibe-Coding this text on Kimi Code CLI with Bash"</code>
                     </div>
                 </div>
                 <div class="code-block">
-                    <code>#include &ltstdio.h&gt
+                    <code>#include &lt;stdio.h&gt;
 
 int main(void) {
     printf("Hello World!\n");
@@ -1082,7 +1226,7 @@ int main(void) {
     return 0;
 }</code>
                 </div>
-                <div class="run-command">Run: gcc main.c -o hello && ./hello</div>
+                <div class="run-command">Run: clang main.c -o main && ./main</div>
                 <div class="done-through">*Done through: Kimi Code CLI · DeepSeek V4 Flash Free · MacBook (Silver MBN [MacBook Neo])*</div>
             </div>
 
@@ -1095,15 +1239,15 @@ int main(void) {
                     </div>
                 </div>
                 <div class="code-block">
-                    <code>#include &ltiostream&gt
+                    <code>#include &lt;iostream&gt;
 
 int main() {
-    std::cout &lt&lt "Hello World!" &lt&lt std::endl;
-    std::cout &lt&lt "I am Vibe-Coding this text on Kimi Code CLI with C++" &lt&lt std::endl;
+    std::cout &lt;&lt; "Hello World!" &lt;&lt; std::endl;
+    std::cout &lt;&lt; "I am Vibe-Coding this text on Kimi Code CLI with C++" &lt;&lt; std::endl;
     return 0;
 }</code>
                 </div>
-                <div class="run-command">Run: g++ main.cpp -o hello && ./hello</div>
+                <div class="run-command">Run: clang++ main.cpp -o main && ./main</div>
                 <div class="done-through">*Done through: Kimi Code CLI · DeepSeek V4 Flash Free · MacBook (Silver MBN [MacBook Neo])*</div>
             </div>
 
@@ -1192,7 +1336,7 @@ pub fn main() void {
                     <code>let () =
   print_endline "Hello World!";
   print_endline "I am Vibe-Coding this text on Kimi Code CLI with OCaml"
-```
+                </code>
                 </div>
                 <div class="run-command">Run: ocaml main.ml</div>
                 <div class="done-through">*Done through: Kimi Code CLI · DeepSeek V4 Flash Free · MacBook (Silver MBN [MacBook Neo])*</div>
@@ -1229,7 +1373,7 @@ IO.puts("I am Vibe-Coding this text on Kimi Code CLI with Elixir")</code>
 main() ->
     io:format("Hello World!~n"),
     io:format("I am Vibe-Coding this text on Kimi Code CLI with Erlang~n").
-```
+                </code>
                 </div>
                 <div class="run-command">Run: erlc -o /tmp main.erl && erl -noshell -pa /tmp -s main main -s init stop</div>
                 <div class="done-through">*Done through: Kimi Code CLI · DeepSeek V4 Flash Free · MacBook (Silver MBN [MacBook Neo])*</div>
@@ -1264,7 +1408,7 @@ print("I am Vibe-Coding this text on Kimi Code CLI with Swift")</code>
     println("Hello World!")
     println("I am Vibe-Coding this text on Kimi Code CLI with Kotlin")
 }
-```
+                </code>
                 </div>
                 <div class="run-command">Run: kotlinc main.kt -include-runtime -d main.jar && java -jar main.jar</div>
                 <div class="done-through">*Done through: Kimi Code CLI · DeepSeek V4 Flash Free · MacBook (Silver MBN [MacBook Neo])*</div>
@@ -1282,7 +1426,7 @@ print("I am Vibe-Coding this text on Kimi Code CLI with Swift")</code>
                     <code>.mode list
 SELECT 'Hello World!';
 SELECT 'I am Vibe-Coding this text on Kimi Code CLI with SQL';
-```
+                </code>
                 </div>
                 <div class="run-command">Run: sqlite3 :memory: < main.sql</div>
                 <div class="done-through">*Done through: Kimi Code CLI · DeepSeek V4 Flash Free · MacBook (Silver MBN [MacBook Neo])*</div>
@@ -1311,7 +1455,7 @@ SELECT 'I am Vibe-Coding this text on Kimi Code CLI with SQL';
         </div>
 
         <div class="code-block">
-            <code>repository-name/
+            <code>tutorial01/
 ├── main.go        ← Go
 ├── main.py        ← Python
 ├── main.ts        ← TypeScript
@@ -1334,7 +1478,7 @@ SELECT 'I am Vibe-Coding this text on Kimi Code CLI with SQL';
 ├── hello-rust/    ← Rust (Cursor version)
 │   └── src/
 │       └── main.rs
-└── README.md      ← this file (also serves as the web interface)</code>
+└── index.html    ← this web interface</code>
         </div>
 
         <div class="section-header" id="roadmap">
@@ -1366,16 +1510,22 @@ SELECT 'I am Vibe-Coding this text on Kimi Code CLI with SQL';
                 </thead>
                 <tbody>
                     <tr>
-                        <td>2025-08-04</td>
+                        <td>2026-08-04</td>
                         <td>v1.0</td>
                         <td>Initial 20-language program launch</td>
                         <td>Kimi Code CLI, OpenCode, Cursor, Meta AI</td>
                     </tr>
                     <tr>
-                        <td>2025-08-04</td>
+                        <td>2026-08-04</td>
                         <td>v1.1</td>
                         <td>Added Gemini 3.1 Pro to AI collaboration table</td>
                         <td>All 5 AI systems</td>
+                    </tr>
+                    <tr>
+                        <td>2026-08-04</td>
+                        <td>v1.2</td>
+                        <td>HTML polish: fixed code-block rendering, duplicate anchor, light-mode navbar, theme icon; standardized run commands; badges jump to cards</td>
+                        <td>Kimi Code CLI (DeepSeek V4 Flash Free (New), thinkingP: max ~)</td>
                     </tr>
                 </tbody>
             </table>
@@ -1407,7 +1557,7 @@ SELECT 'I am Vibe-Coding this text on Kimi Code CLI with SQL';
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2025 tutorial01 • First Programs in 20 Languages • Powered by Multi-AI Collaboration</p>
+                <p>&copy; 2026 tutorial01 • First Programs in 20 Languages • Powered by Multi-AI Collaboration</p>
             </div>
         </div>
     </footer>
@@ -1421,38 +1571,10 @@ SELECT 'I am Vibe-Coding this text on Kimi Code CLI with SQL';
             
             html.setAttribute('data-theme', newTheme);
             localStorage.setItem('theme', newTheme);
-            
-            // Update icon
-            const icon = document.querySelector('.theme-toggle svg');
-            if (newTheme === 'light') {
-                icon.innerHTML = '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>';
-            } else {
-                icon.innerHTML = '<path d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 1 1-8 0 4 4 0 0 1 8 0z"></path>';
-            }
+            setThemeIcon(newTheme);
             
             // Show feedback
             showStatus(`Theme switched to ${newTheme} mode`);
-        }
-
-        // Tab functionality
-        function showTab(tabName) {
-            // Hide all tab contents
-            document.querySelectorAll('.tab-content').forEach(tab => {
-                tab.classList.remove('active');
-            });
-            
-            // Remove active class from all tab buttons
-            document.querySelectorAll('.tab-btn').forEach(btn => {
-                btn.classList.remove('active');
-            });
-            
-            // Show selected tab content
-            document.getElementById(tabName).classList.add('active');
-            
-            // Add active class to clicked button
-            event.target.classList.add('active');
-            
-            showStatus(`Showing ${tabName} section`);
         }
 
         // Smooth scrolling for navigation links
@@ -1490,20 +1612,38 @@ SELECT 'I am Vibe-Coding this text on Kimi Code CLI with SQL';
             }, 2000);
         }
 
-        // Language badge click effect
+        // Language badge / table cell click → jump to the matching deep-dive card
         document.querySelectorAll('.language-badge, .lang-cell').forEach(badge => {
             badge.addEventListener('click', function() {
-                const text = this.textContent.trim();
-                showStatus(`Filtering to show ${text} language`);
+                const text = this.textContent.trim().replace(/^RB\s*/, '');
+                const cards = document.querySelectorAll('.language-card');
+                const card = Array.from(cards).find(c => c.querySelector('h3').textContent.trim() === text);
+                if (card) {
+                    card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                    card.style.boxShadow = '0 0 0 3px var(--primary-color)';
+                    setTimeout(() => { card.style.boxShadow = ''; }, 2000);
+                    showStatus(`Showing ${text}`);
+                } else {
+                    showStatus(`No deep-dive card for ${text}`);
+                }
             });
         });
 
         // Initialize theme from localStorage
+        function setThemeIcon(theme) {
+            const icon = document.querySelector('.theme-toggle svg');
+            if (icon) {
+                icon.innerHTML = theme === 'light'
+                    ? '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>'
+                    : '<path d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 1 1-8 0 4 4 0 0 1 8 0z"></path>';
+            }
+        }
+
         function initTheme() {
             const savedTheme = localStorage.getItem('theme');
-            if (savedTheme) {
-                document.documentElement.setAttribute('data-theme', savedTheme);
-            }
+            const theme = savedTheme === 'light' ? 'light' : 'dark';
+            document.documentElement.setAttribute('data-theme', theme);
+            setThemeIcon(theme);
         }
 
         // Add loading animation to cards
@@ -1535,11 +1675,7 @@ SELECT 'I am Vibe-Coding this text on Kimi Code CLI with SQL';
             // Add scroll effect to navigation
             window.addEventListener('scroll', function() {
                 const nav = document.querySelector('nav');
-                if (window.scrollY > 100) {
-                    nav.style.background = 'rgba(15, 23, 42, 0.98)';
-                } else {
-                    nav.style.background = 'rgba(15, 23, 42, 0.95)';
-                }
+                nav.classList.toggle('scrolled', window.scrollY > 100);
             });
         });
     </script>

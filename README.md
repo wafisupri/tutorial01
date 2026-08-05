@@ -64,10 +64,10 @@ This project involves **5 AI systems**:
 | Java | `Main.java` | `javac Main.java && java Main` | Kimi Code CLI |
 | C# | `main.cs` | `dotnet run main.cs` | Kimi Code CLI |
 | Zig | `main.zig` | `zig run main.zig` | Kimi Code CLI |
-| Haskell | `main.hs` | `ghc main.hs && ./main` | Kimi Code CLI |
+| Haskell | `main.hs` | `runhaskell main.hs` | Kimi Code CLI |
 | OCaml | `main.ml` | `ocaml main.ml` | Kimi Code CLI |
 | Elixir | `main.exs` | `elixir main.exs` | Kimi Code CLI |
-| Erlang | `main.erl` | `erlc main.erl && erl -noshell -s main main -s init stop` | Kimi Code CLI |
+| Erlang | `main.erl` | `erlc -o /tmp main.erl && erl -noshell -pa /tmp -s main main -s init stop` | Kimi Code CLI |
 | Swift | `main.swift` | `swift main.swift` | Kimi Code CLI |
 | Kotlin | `main.kt` | `kotlinc main.kt -include-runtime -d main.jar && java -jar main.jar` | Kimi Code CLI |
 | SQL | `main.sql` | `sqlite3 :memory: < main.sql` | Kimi Code CLI |
@@ -158,7 +158,7 @@ int main(void) {
     return 0;
 }
 ```
-**Run:** `gcc main.c -o hello && ./hello`
+**Run:** `clang main.c -o main && ./main`
 *Done through: Kimi Code CLI · DeepSeek V4 Flash Free · MacBook (Silver MBN [MacBook Neo])*
 
 ### C++
@@ -171,7 +171,7 @@ int main() {
     return 0;
 }
 ```
-**Run:** `g++ main.cpp -o hello && ./hello`
+**Run:** `clang++ main.cpp -o main && ./main`
 *Done through: Kimi Code CLI · DeepSeek V4 Flash Free · MacBook (Silver MBN [MacBook Neo])*
 
 ### Java
@@ -321,3 +321,8 @@ tutorial01/
 - [ ] **WASM Target** — Compile Go / Rust hellos to WASM and run in browser
 
 *This README layout and presentation were drafted by **Meta AI** as a rebuild proposal and reconciled by **Kimi Code CLI** against the actual repository. All 20 programs were scaffolded with Kimi Code CLI (DeepSeek V4 Flash Free) on MacBook (Silver MBN [MacBook Neo]); the Go and Rust programs carry OpenCode / Cursor credit lines in their code. August 2026*
+
+## Changelog
+
+- **2026-08-04 — v1.2** — `index.html` polish pass by **Kimi Code CLI** (DeepSeek V4 Flash Free (New), thinkingP: max ~) on MacBook (Silver MBN [MacBook Neo]): fixed code-block rendering in the C/C++/OCaml/Erlang/Kotlin/SQL cards, removed a duplicated section anchor, fixed the light-mode navbar and theme icon on load, standardized run commands (`clang`/`clang++`, `runhaskell`, `erlc -o /tmp`), and made language badges jump to their deep-dive cards.
+- **2026-08-04 — v1.1** — Added the `index.html` web interface (Kimi Code CLI · DeepSeek V4 Flash Free · MacBook (Silver MBN [MacBook Neo])).
