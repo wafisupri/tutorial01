@@ -128,17 +128,18 @@
         }
 
         .logo {
-            font-size: 1.5rem;
+            font-size: clamp(1.25rem, 3vw, 1.5rem);
             font-weight: 700;
             background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
             background-clip: text;
+            white-space: nowrap;
         }
 
         .nav-links {
             display: flex;
-            gap: 2rem;
+            gap: clamp(0.75rem, 2vw, 2rem);
             list-style: none;
         }
 
@@ -146,8 +147,10 @@
             color: var(--text-secondary);
             text-decoration: none;
             font-weight: 500;
+            font-size: clamp(0.8rem, 1.8vw, 1rem);
             transition: all 0.3s ease;
             position: relative;
+            white-space: nowrap;
         }
 
         .nav-links a:hover {
@@ -621,6 +624,14 @@
                 position: sticky;
                 top: 60px;
                 z-index: 10;
+            }
+
+            .nav-links {
+                gap: 1rem;
+            }
+
+            .nav-links a {
+                font-size: 0.8rem;
             }
         }
 
