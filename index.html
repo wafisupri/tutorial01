@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>tutorial01 - First Programs in 20 Languages</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><defs><linearGradient id='g' x1='0%' y1='0%' x2='100%' y2='100%'><stop offset='0%' stop-color='%236366f1'/><stop offset='100%' stop-color='%23ec4899'/></linearGradient></defs><rect width='100' height='100' rx='20' fill='url(%23g)'/><text x='50' y='68' font-family='system-ui, sans-serif' font-size='50' font-weight='700' fill='white' text-anchor='middle' dominant-baseline='central'>t01</text></svg>">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -25,7 +26,7 @@
             --background-light: #1e293b;
             --background-lighter: #334155;
             --text-primary: #f8fafc;
-            --text-secondary: #cbd5e1;
+            --text-secondary: #e2e8f0;
             --text-muted: #94a3b8;
             --border-color: #334155;
             --card-bg: #1e293b;
@@ -44,8 +45,8 @@
             --background-light: #f8fafc;
             --background-lighter: #f1f5f9;
             --text-primary: #0f172a;
-            --text-secondary: #475569;
-            --text-muted: #94a3b8;
+            --text-secondary: #334155;
+            --text-muted: #64748b;
             --border-color: #e2e8f0;
             --card-bg: #ffffff;
         }
@@ -284,50 +285,22 @@
             border-bottom: 1px solid var(--border-color);
         }
 
-        .ai-table th {
-            background: var(--background-light);
-            font-weight: 600;
-            color: var(--primary-color);
-        }
-
-        .ai-table tr:hover {
-            background: var(--background-light);
-        }
-
-        .ai-name {
-            font-weight: 700;
-            color: var(--secondary-color);
-        }
-
-        /* Languages Overview Table */
-        .languages-overview {
-            background: var(--card-bg);
-            border-radius: 1rem;
-            padding: 2rem;
-            margin: 2rem 0;
-            border: 1px solid var(--border-color);
-            overflow-x: auto;
-        }
-
-        .languages-table {
-            width: 100%;
-            border-collapse: collapse;
-            min-width: 800px;
-        }
-
-        .languages-table th,
-        .languages-table td {
-            padding: 1rem;
-            text-align: left;
-            border-bottom: 1px solid var(--border-color);
-        }
-
         .languages-table th {
             background: var(--background-light);
             font-weight: 600;
             color: var(--primary-color);
             position: sticky;
-            top: 80px;
+            top: 70px;
+            z-index: 10;
+        }
+
+        .ai-table th {
+            background: var(--background-light);
+            font-weight: 600;
+            color: var(--primary-color);
+            position: sticky;
+            top: 70px;
+            z-index: 10;
         }
 
         .lang-cell {
@@ -602,6 +575,13 @@
             .languages-table td {
                 padding: 0.5rem;
                 font-size: 0.9rem;
+            }
+
+            .ai-table th,
+            .languages-table th {
+                position: sticky;
+                top: 60px;
+                z-index: 10;
             }
         }
 
