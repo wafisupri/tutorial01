@@ -324,5 +324,6 @@ tutorial01/
 
 ## Changelog
 
+- **2026-08-07 — v1.3** — Dark mode contrast pass on `index.html` by **Kimi Code CLI** (DeepSeek V4 Flash Free) on MacBook (Silver MBN [MacBook Neo]): added an explicit `[data-theme="dark"]` CSS block so the background actually renders dark regardless of system color-scheme preference, then lifted the dark palette so content pops in a dark room — page background `#020617`, content cards `#1e293b` (~25% lighter), borders `#475569`, softer text tones (`#f1f5f9` / `#d1d5db`), and a brighter hover shade `#334155`.
 - **2026-08-04 — v1.2** — `index.html` polish pass by **Kimi Code CLI** (DeepSeek V4 Flash Free (New), thinkingP: max ~) on MacBook (Silver MBN [MacBook Neo]): fixed code-block rendering in the C/C++/OCaml/Erlang/Kotlin/SQL cards, removed a duplicated section anchor, fixed the light-mode navbar and theme icon on load, standardized run commands (`clang`/`clang++`, `runhaskell`, `erlc -o /tmp`), and made language badges jump to their deep-dive cards.
 - **2026-08-04 — v1.1** — Added the `index.html` web interface (Kimi Code CLI · DeepSeek V4 Flash Free · MacBook (Silver MBN [MacBook Neo])).
