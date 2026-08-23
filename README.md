@@ -312,10 +312,17 @@ tutorial01/
 └── README.md      ← this file
 ```
 
+## 🇧🇳 New: Brunei AI Vision
+
+A new project folder has landed! See [`brunei-ai-vision/`](./brunei-ai-vision/) — a strategy for building a **national AI for Brunei Darussalam** using Small Language Models + Retrieval-Augmented Generation. Includes a full conversation transcript and a phased build plan starting from zero budget.
+
+---
+
 ## Roadmap
 
 - [ ] **C LRU Cache** — Thread-safe LRU cache in pure C with tests (`lru_cache.c`)
 - [ ] **Next.js + tRPC + Prisma Stack** — Scaffold full-stack playground (`next-trpc-prisma/`) with vibe-coded Hello API
+- [x] **Brunei AI Vision** — SLM + RAG strategy for a national AI (`brunei-ai-vision/`)
 - [ ] **SQL Migration Tasks** — Migration playground: up/down, seed, rollback
 - [ ] **Haskell / OCaml Deep Dive** — Functional hello worlds + pattern matching showcase
 - [ ] **WASM Target** — Compile Go / Rust hellos to WASM and run in browser

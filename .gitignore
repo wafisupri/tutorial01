@@ -5,3 +5,8 @@ target/
 *.class
 *.beam
 *.jar
+Cargo.lock
+hello-rust/Cargo.lock
+*.exe
+*.out
+*.dSYM/
